@@ -1,20 +1,20 @@
 {
-  "name": "pytorch_ranger",
-  "package": "pytorch-ranger",
-  "version": "1.0.0",
-  "title": "مكتبة pytorch_ranger — مكتبة pytorch_ranger للغة APL للغة APL",
-  "description": "مكتبة pytorch_ranger للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_ranger.",
-  "entry": "pytorch_ranger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytorch-ranger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytorch_ranger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_ranger"
+ "name": "pytorch_ranger",
+ "package": "pytorch-ranger",
+ "version": "1.0.0",
+ "title": "مكتبة pytorch_ranger للغة APL",
+ "description": "مكتبة pytorch_ranger للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_ranger.",
+ "entry": "pytorch_ranger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytorch-ranger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytorch_ranger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_ranger"
 }
